@@ -44,7 +44,7 @@
 
 [SIZE=6][B]Optional Compatibility[/B][/SIZE]
 [LIST]
-[*][SIZE=5]Thriller and CD-audio compatibility is available as a separate download containing our add-on patches only[/SIZE]
+[*][SIZE=5]Thriller and CD-audio compatibility add-ons are included in optional_patches/ inside the main ZIP and are also available separately[/SIZE]
 [*][SIZE=5]Obtain the original patches from their creators, apply them first, then apply our matching FULL or DEMO compatibility BPS[/SIZE]
 [*][SIZE=5]Use the input CRC listed in the compatibility README to select Thriller, CD audio, or CD audio followed by Thriller[/SIZE]
 [*][SIZE=5]Do not apply our standard patch as an extra step; the compatibility add-on already supplies Remember The Time[/SIZE]
@@ -53,7 +53,7 @@
 
 [SIZE=6][B]Downloads[/B][/SIZE]
 [LIST]
-[*][SIZE=5][url=https://github.com/RetchERez/MichaelJacksonsMoonwalker_RememberTheTime/raw/refs/heads/main/RememberTheTime_v16.zip]Main v1.6 download: FULL, DEMO and README[/url][/SIZE]
+[*][SIZE=5][url=https://github.com/RetchERez/MichaelJacksonsMoonwalker_RememberTheTime/raw/refs/heads/main/RememberTheTime_v16.zip]Main v1.6 download: FULL, DEMO and optional compatibility add-ons[/url][/SIZE]
 [*][SIZE=5][url=https://github.com/RetchERez/MichaelJacksonsMoonwalker_RememberTheTime/raw/refs/heads/main/RememberTheTime_v16_Compatibility.zip]Separate v1.6 compatibility add-ons[/url][/SIZE]
 [*][SIZE=5][url=https://www.romhacking.net/hacks/10102/]ROMhacking.net project page[/url][/SIZE]
 [*][SIZE=5][url=https://www.romhacking.net/hacks/5417/]Original Thriller/CD-audio project[/url][/SIZE]
@@ -68,7 +68,7 @@
 [*][SIZE=5]Choose FULL or DEMO, then apply its BPS patch directly to a clean original ROM using a compatible BPS patcher[/SIZE]
 [*][SIZE=5]Start a new game rather than loading a save state from an older release or another music version[/SIZE]
 [*][SIZE=5]REV01 and Rev A are not supported[/SIZE]
-[*][SIZE=5]The main ZIP contains only our FULL patch, DEMO patch and README.txt, with no ROM included[/SIZE]
+[*][SIZE=5]The main ZIP contains our standard FULL and DEMO patches, README.txt and optional_patches/ with our compatibility add-ons, with no ROM included[/SIZE]
 [/LIST]
 
 [SIZE=6][B]Changelog[/B][/SIZE]

@@ -10,12 +10,12 @@ Three original Egyptian stages for Michael Jackson's Moonwalker on Sega Genesis 
 
 | Download | Required input |
 | --- | --- |
-| [Main v1.6 ZIP](RememberTheTime_v16.zip?raw=true) | Clean World REV00 ROM, CRC32 `6A70791B` |
+| [Main v1.6 ZIP](RememberTheTime_v16.zip?raw=true) | Clean World REV00 for standard patches; prepared ROM for optional_patches/ |
 | [Separate compatibility add-ons](RememberTheTime_v16_Compatibility.zip?raw=true) | ROM already patched with the original Thriller and/or CD-audio patches |
 
-The main ZIP contains exactly **FULL**, **DEMO** and **README.txt**. Both editions use the rebuilt Remember The Time soundtrack. Apply one BPS directly to your clean ROM.
+At the top level, the main ZIP contains **FULL**, **DEMO** and **README.txt**. Both editions use the rebuilt Remember The Time soundtrack. Apply one of these standard BPS patches directly to clean REV00, CRC32 `6A70791B`.
 
-The compatibility download contains **our changes only**. Obtain the [original Thriller/CD-audio patches from their creators](https://www.romhacking.net/hacks/5417/), apply them first, then use our matching compatibility BPS. Do not apply our standard patch as an additional step.
+The **optional_patches/** folder contains **our compatibility changes only** and its own README. The same add-ons are also available in the compatibility-only download. Obtain the [original Thriller/CD-audio patches from their creators](https://www.romhacking.net/hacks/5417/), apply them first, then use our matching compatibility BPS. Do not apply our standard patch as an additional step.
 
 ### Compatibility inputs
 
@@ -46,7 +46,7 @@ Each folder offers FULL and DEMO. Read the compatibility README for exact input 
 - Reduced sprite load without removing enemies or changing the artwork
 - Faster Dance Magic timing calculations
 - Mounted 24 decorative banners and cloths, restored their scenery margins and repaired exterior pillar support
-- Two straightforward main patches, with compatibility distributed separately
+- Two straightforward standard patches, with our compatibility add-ons in optional_patches/
 
 ## Screenshots
 
