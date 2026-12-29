@@ -91,3 +91,7 @@ REV01 and Rev A are not supported. Use a BPS-compatible patcher and start a new 
 Original compatibility project: [Thriller/CD-audio hack](https://www.romhacking.net/hacks/5417/). Those original patches remain the work of their creators and are required separately.
 
 *This is the craziest thing I've ever AI-directed.*
+
+---
+
+Unofficial fan project. Ownership, reuse and warranty: [legal notice](LEGAL.md)
